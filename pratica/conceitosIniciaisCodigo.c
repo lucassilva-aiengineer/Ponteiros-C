@@ -4,7 +4,7 @@
 
 void modificacoesIniciais(){
 
-        int numero; 
+    int numero; 
     int *P;
 
     P = &numero; //Associamos o endereço de memória do número ao ponteiro. 
@@ -26,13 +26,13 @@ void modificacoesIniciais(){
 
     printf("Imprimindo o endereco de memoria da variavel: %d", &numero); // O endereço de memória da variável que deve ser igual ao ponteiro. 
 
-    
+    *P = 20; // Reatribuindo um valor a variável. 
+
 }
 
+void conceitosIniciais2(){
 
-int main(){
-
-    // Alterando o valor de um ponteiro, dereferencing 
+        // Alterando o valor de um ponteiro, dereferencing 
 
     int numeroInteiro; 
     int *P; 
@@ -53,7 +53,42 @@ int main(){
     printf("Numero armazenado pelo ponteiro: %d\n", *P);
     printf("Endereco de memoria armazenado no ponteiro: %d\n", P); 
 
-    return 0; 
+}
+
+
+int main(){
+
+    // Outras ideias importantes 
+
+    int numeroA; 
+
+    int *P; 
+    P = &numeroA; 
+
+    numeroA = 15; 
+
+    // Uma revisão rápida. 
+
+    // printf("Endereco de memoria armazenado: %d\n", P); 
+    // printf("Endereco ponteiro: %d\n", &P);
+    // printf("Dereferecing, valor armazenado pelo variavel referenciada pelo ponteiro: %d\n", *P); 
+
+    // // Variável 
+    // printf("Valor armazenado pela variavel: %d\n", numeroA);
+    // printf("Endereco de memoria variavel: %d\n", &numeroA); 
+
+
+    int numeroB = 20;
+    
+    *P = numeroB; // Será que o valor referênciado pelo ponteiro será trocado?
+                // No caso não pois para trocarmos o que está sendo referênciado deveriamos 
+                // referênciar um novo endereço de memória, isto quando fala-se de variáveis. 
+
+    printf("Valor referenciado pelo ponteiro: %d", *P); // Acessando o valor que a variável que tem seu endereço de memória atrelado 
+                                                        // Ao ponteiro carrega. 
+
+
+    return 0;
 }
 
 // Criando um executável:
