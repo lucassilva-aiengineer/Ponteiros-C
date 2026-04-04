@@ -16,5 +16,7 @@ int main(){
     printf("Endereco de memoria do proximo inteiro: %d\n", P + 1);  // É incrementada quatro unidades, pois  o endereço do próximo inteiro
     // ocupará quatro bytes, quatro posições na memória.
 
+    // Número de bytes coupados. 
+    printf("Numero de bytes utilizados: %d", sizeof(int));
     return 0; 
 }

@@ -9,12 +9,15 @@
 
 void declarandoPonteiros(){
 
+// Declarando ponteiros de inteiros 
     int a; 
     int *P;
 
+// Declarando ponteiros de carcteres 
     char b; 
     char *P0; 
 
+// Declarando ponteiros de doubles, números decimais com o double de precisão dos floats.
     double c;
     double *P1; 
 
